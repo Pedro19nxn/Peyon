@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Pidiendo peldonnn</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para el amor de mi vida y lo que mas amo en la vidaaa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #ffe6f2; 
+      /* Fondo rosita pastel */
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+    }
+
+    #no-btn {
+      font-size: 14px;
+    }
+
+    #mensaje-arriba {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="mensaje-arriba">MiMi amor yo sé que lo que pasó ayer fue error mío, por no confiar pero encerio perdón amor, perdón por hacerte sentir mal yo no era mi intención yo solo quería saber sabes amor, te prometo que trabajaré eso de mi amor pero perdón amor ❤️ si?</div>
+  <div id="perdonar">
+    <h1>Perdóname, porfaaa amor</h1>
+    <img src="https://i.pinimg.com/originals/5f/53/d5/5f53d5ab249a674e30709668d00b445a.gif" alt="Osito pidiendo perdón">
+    <p>:</p>
+    <div id="mensaje"></div>
+    <button id="no-btn" onclick="cambiarTexto()">No</button>
+    <button id="si-btn" onclick="cambiarPagina()">Sí</button>
+  </div>
+  <div id="agradecer" style="display:none;">
+    <h1>Te amo mucho, mi princesita hermocha</h1>
+    <img src="https://media2.giphy.com/media/P3CZolxd8DeRy4g4fM/giphy.gif?cid=ecf05e473tk3911uk0pboh3yrzjp0hbgos2ae3w5ds8p357c&ep=v1_gifs_related&rid=giphy.gif&ct=g" alt="Ositos besándose">
+    <p>Gracias por perdonarme, me haces muy feliz :)</p>
+  </div>
+
+  <script>
+    let contador = 0;
+
+    function cambiarTexto() {
+      contador++;
+      let mensaje = '';
+      switch (contador) {
+        case 1:
+          mensaje = 'Ándalee';
+          break;
+        case 2:
+          mensaje = 'Por favorcito bb:(';
+          break;
+        case 3:
+          mensaje = 'Hago lo que quieras, ¿sí amor?';
+          break;
+        case 4:
+          mensaje = 'A la cuenta de 3 voy a llorar he';
+          break;
+        case 5:
+          mensaje = 'UNO';
+          moverBotonAleatoriamente();
+          break;
+        case 6:
+          mensaje = 'DOS';
+          break;
+        case 7:
+          mensaje = 'DOS Y MEDIO';
+          break;
+        case 8:
+          mensaje = 'DOS Y TRES CUARTOS';
+          break;
+        case 9:
+          mensaje = 'Te amoooo, porfaa';
+          document.getElementById('no-btn').innerHTML = 'Sí';
+          document.getElementById('no-btn').setAttribute('onclick', 'cambiarPagina()');
+          break;
+        default:
+          break;
+      }
+      document.getElementById('mensaje').innerHTML = mensaje;
+    }
+
+    function cambiarPagina() {
+      document.getElementById('perdonar').style.display = 'none';
+      document.getElementById('agradecer').style.display = 'block';
+    }
+
+    function moverBotonAleatoriamente() {
+      const botonNo = document.getElementById('no-btn');
+      const anchoVentana = window.innerWidth - botonNo.offsetWidth;
+      const altoVentana = window.innerHeight - botonNo.offsetHeight;
+      const nuevoLeft = Math.floor(Math.random() * anchoVentana);
+      const nuevoTop = Math.floor(Math.random() * altoVentana);
+      botonNo.style.left = nuevoLeft + 'px';
+      botonNo.style.top = nuevoTop + 'px';
+    }
+    window.addEventListener('resize', () => {
+      moverBotonAleatoriamente();
+    });
+    moverBotonAleatoriamente(); // Para mover el botón al cargar la página
+  </script>
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
